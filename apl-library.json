@@ -1,20 +1,20 @@
 {
-  "name": "google_auth_httplib2",
-  "package": "google-auth-httplib2",
-  "version": "1.0.0",
-  "title": "مكتبة google_auth_httplib2 — مكتبة google_auth_httplib2 للغة APL للغة APL",
-  "description": "مكتبة google_auth_httplib2 للغة APL. كلمات عربية للغة APL تلف حزمة google_auth_httplib2.",
-  "entry": "google_auth_httplib2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "google-auth-httplib2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "google_auth_httplib2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-google_auth_httplib2"
+ "name": "google_auth_httplib2",
+ "package": "google-auth-httplib2",
+ "version": "1.0.0",
+ "title": "مكتبة google_auth_httplib2 للغة APL",
+ "description": "مكتبة google_auth_httplib2 للغة APL. كلمات عربية للغة APL تلف حزمة google_auth_httplib2.",
+ "entry": "google_auth_httplib2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "google-auth-httplib2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "google_auth_httplib2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-google_auth_httplib2"
 }
